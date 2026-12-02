@@ -118,15 +118,6 @@
       "commercialTitle": true
     },
     {
-      "name": "Crown Penang",
-      "priceFrom": 1063000,
-      "priceTo": 1306000,
-      "area": "island",
-      "neighbourhood": "Tanjung Tokong",
-      "type": "highrise",
-      "commercialTitle": true
-    },
-    {
       "name": "D'Aleena",
       "priceFrom": 400000,
       "priceTo": 689000,
