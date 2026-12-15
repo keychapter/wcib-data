@@ -73,6 +73,15 @@
       "commercialTitle": false
     },
     {
+      "name": "Aurum Hills",
+      "priceFrom": 1298000,
+      "priceTo": 2400000,
+      "area": "mainland",
+      "neighbourhood": "Alma",
+      "type": "landed",
+      "commercialTitle": false
+    },
+    {
       "name": "Ayana Residence",
       "priceFrom": 335000,
       "priceTo": 357500,
